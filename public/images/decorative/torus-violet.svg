@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <radialGradient id="torusBody" cx="34%" cy="28%" r="72%" fx="28%" fy="22%">
+      <stop offset="0%" stop-color="#EDE9FE"/>
+      <stop offset="18%" stop-color="#A78BFA"/>
+      <stop offset="48%" stop-color="#7C3AED"/>
+      <stop offset="78%" stop-color="#3B0764"/>
+      <stop offset="100%" stop-color="#1A0533"/>
+    </radialGradient>
+    <linearGradient id="rimBounce" x1="15%" y1="85%" x2="88%" y2="15%">
+      <stop offset="0%" stop-color="#F044C8" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#8B5CF6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#DDD6FE" stop-opacity="0.75"/>
+    </linearGradient>
+    <radialGradient id="innerShadow" cx="62%" cy="62%" r="55%">
+      <stop offset="45%" stop-color="#090214" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#090214" stop-opacity="0.82"/>
+    </radialGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#7C3AED" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#softGlow)" transform="rotate(-18 120 120)">
+    <ellipse cx="120" cy="120" rx="86" ry="68" stroke="url(#torusBody)" stroke-width="44"/>
+    <ellipse cx="120" cy="120" rx="86" ry="68" stroke="url(#innerShadow)" stroke-width="44"/>
+    <ellipse cx="120" cy="120" rx="106" ry="88" stroke="url(#rimBounce)" stroke-width="2.5"/>
+    <path d="M58 84C74 63 106 54 138 60" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="6" stroke-linecap="round"/>
+    <path d="M168 152C151 171 121 180 92 175" stroke="#F044C8" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

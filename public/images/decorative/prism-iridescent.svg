@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <defs>
+    <linearGradient id="pillBody" x1="36" y1="36" x2="184" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F3FF"/>
+      <stop offset="28%" stop-color="#C084FC"/>
+      <stop offset="62%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#F044C8"/>
+    </linearGradient>
+    <linearGradient id="pillShade" x1="170" y1="60" x2="60" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#120624" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#120624" stop-opacity="0.65"/>
+    </linearGradient>
+    <filter id="pillShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#8B5CF6" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#pillShadow)" transform="rotate(32 110 110)">
+    <rect x="66" y="30" width="88" height="160" rx="44" fill="url(#pillBody)"/>
+    <rect x="66" y="30" width="88" height="160" rx="44" fill="url(#pillShade)"/>
+    <rect x="78" y="44" width="16" height="92" rx="8" fill="#FFFFFF" fill-opacity="0.48"/>
+  </g>
+</svg>

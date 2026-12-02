@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <defs>
+    <radialGradient id="chromeSplash" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="28%" stop-color="#DDD6FE"/>
+      <stop offset="62%" stop-color="#93C5FD"/>
+      <stop offset="85%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </radialGradient>
+    <filter id="splashDrop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#8B5CF6" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <g filter="url(#splashDrop)">
+    <path d="M110 20C122 20 120 68 132 74C144 80 182 44 190 56C198 68 152 96 154 110C156 124 202 142 194 156C186 170 142 142 130 150C118 158 128 202 112 202C96 202 102 156 90 148C78 140 36 172 28 158C20 144 66 122 66 108C66 94 22 68 32 54C42 40 78 78 90 72C102 66 98 20 110 20Z" fill="url(#chromeSplash)"/>
+    <circle cx="104" cy="98" r="14" fill="#FFFFFF" fill-opacity="0.55"/>
+  </g>
+</svg>

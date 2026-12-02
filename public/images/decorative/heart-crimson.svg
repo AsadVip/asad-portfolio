@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <defs>
+    <radialGradient id="heartGrad" cx="34%" cy="26%" r="72%">
+      <stop offset="0%" stop-color="#FFE4E6"/>
+      <stop offset="25%" stop-color="#FB7185"/>
+      <stop offset="62%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#4C0519"/>
+    </radialGradient>
+    <filter id="heartGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#E11D48" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+  <g filter="url(#heartGlow)" transform="rotate(-16 110 110)">
+    <path d="M110 186C110 186 34 138 34 82C34 54 56 36 80 36C96 36 106 45 110 54C114 45 124 36 140 36C164 36 186 54 186 82C186 138 110 186 110 186Z" fill="url(#heartGrad)"/>
+    <ellipse cx="74" cy="68" rx="16" ry="9" transform="rotate(-30 74 68)" fill="#FFFFFF" fill-opacity="0.55"/>
+  </g>
+</svg>
