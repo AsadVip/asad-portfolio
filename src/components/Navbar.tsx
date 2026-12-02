@@ -2,6 +2,7 @@ import { ArrowUpRight, Download, Menu, X } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useEffect, useRef, useState } from 'react';
 import { siteData } from '../data/site';
+import { SocialLinks } from './SocialLinks';
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -272,6 +273,7 @@ export function Navbar() {
                 <Download className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Download Resume (PDF)</span>
               </a>
+              <SocialLinks variant="dark" className="justify-center pt-1" />
             </div>
           </motion.div>
         )}

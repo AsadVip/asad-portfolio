@@ -1,13 +1,10 @@
 import { ArrowUp, ArrowUpRight, Download } from 'lucide-react';
 import { siteData } from '../data/site';
+import { SocialLinks } from './SocialLinks';
 
 const CURRENT_YEAR = new Date().getFullYear();
 
 export function Footer() {
-  const optionalSocialEntries = Object.entries(siteData.optionalSocials).filter(
-    ([, url]) => Boolean(url && url.trim().length > 0)
-  );
-
   const handleBackToTop = () => {
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
@@ -29,6 +26,7 @@ export function Footer() {
             <p className="mt-2.5 max-w-sm text-xs leading-relaxed text-[#A5A5A5] sm:mt-3 sm:text-sm">
               {siteData.role}
             </p>
+            <SocialLinks variant="dark" showLabels className="mt-5" />
           </div>
 
           {/* 2-Column Navigation + Contact Side-by-Side on Mobile */}
@@ -50,19 +48,6 @@ export function Footer() {
                       className="inline-block py-0.5 text-[#A5A5A5] transition-colors hover:text-white"
                     >
                       {item.label}
-                    </a>
-                  </li>
-                ))}
-                {optionalSocialEntries.map(([platform, url]) => (
-                  <li key={platform}>
-                    <a
-                      href={url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 py-0.5 capitalize text-[#A5A5A5] hover:text-white"
-                    >
-                      <span>{platform}</span>
-                      <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
                     </a>
                   </li>
                 ))}

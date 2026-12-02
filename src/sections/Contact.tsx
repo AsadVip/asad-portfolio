@@ -9,6 +9,7 @@ import {
   MessageCircle,
 } from 'lucide-react';
 import { type FormEvent, useState } from 'react';
+import { SocialLinks } from '../components/SocialLinks';
 import { siteData } from '../data/site';
 
 interface ContactProps {
@@ -298,6 +299,13 @@ export function Contact({ subject, onSubjectChange }: ContactProps) {
                   <span>Download Resume (PDF)</span>
                 </a>
               </p>
+
+              <div className="border-t border-[#111111]/12 pt-4">
+                <p className="text-xs font-bold tracking-[0.14em] text-[#444440] uppercase">
+                  Follow &amp; Connect
+                </p>
+                <SocialLinks variant="light" showLabels className="mt-3" />
+              </div>
             </div>
           </div>
 

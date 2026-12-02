@@ -45,6 +45,14 @@ export interface SkillCategory {
 export type CurrencyCode = 'USD' | 'EUR' | 'AUD';
 export type PricingCategory = 'web' | 'marketing';
 export type ClientRegion = 'Europe' | 'Australia';
+export type SocialPlatform = 'youtube' | 'facebook' | 'linkedin' | 'tiktok' | 'instagram';
+
+export interface SocialProfile {
+  platform: SocialPlatform;
+  label: string;
+  href: string;
+  handle: string;
+}
 
 export interface PricingPlan {
   id: string;
@@ -113,6 +121,7 @@ export interface SiteConfig {
   navigation: NavItem[];
   capabilityStrip: CapabilityBadge[];
   verifiedLinks: SocialChannel[];
+  socialLinks: SocialProfile[];
   optionalSocials: {
     github: string;
     linkedin: string;
@@ -209,11 +218,44 @@ export const siteData: SiteConfig = {
     },
   ],
 
+  socialLinks: [
+    {
+      platform: 'youtube',
+      label: 'YouTube',
+      href: 'https://www.youtube.com/@MacDigitaAgencyYoutube/videos',
+      handle: '@MacDigitaAgencyYoutube',
+    },
+    {
+      platform: 'instagram',
+      label: 'Instagram',
+      href: 'https://www.instagram.com/muhammedasadchuhadry/',
+      handle: '@muhammedasadchuhadry',
+    },
+    {
+      platform: 'tiktok',
+      label: 'TikTok',
+      href: 'https://www.tiktok.com/@macdigitalagency0',
+      handle: '@macdigitalagency0',
+    },
+    {
+      platform: 'facebook',
+      label: 'Facebook',
+      href: 'https://www.facebook.com/profile.php?id=61583029653718',
+      handle: 'MAC Digital Agency',
+    },
+    {
+      platform: 'linkedin',
+      label: 'LinkedIn',
+      href: 'https://www.linkedin.com/in/muhammad-asad-chuadhary-6172663b6/',
+      handle: 'Muhammad Asad Chaudhary',
+    },
+  ],
+
   optionalSocials: {
     github: '',
-    linkedin: '',
-    instagram: '',
-    facebook: '',
+    linkedin: 'https://www.linkedin.com/in/muhammad-asad-chuadhary-6172663b6/',
+    instagram: 'https://www.instagram.com/muhammedasadchuhadry/',
+    facebook: 'https://www.facebook.com/profile.php?id=61583029653718',
   },
 
   about: {
@@ -414,8 +456,8 @@ export const siteData: SiteConfig = {
   pricing: {
     heading: 'PRICING',
     subheading:
-      'Transparent international freelance & boutique agency packages across websites, dental clinic platforms, Meta Ads, and Canva design.',
-    note: 'Prices reflect current international freelance & boutique agency market rates. Domain, hosting, and Meta ad spend are billed separately. Custom quotes available for multi-location clinics or bespoke apps.',
+      'Competitive international remote freelance & boutique agency packages across websites, dental clinic platforms, Meta Ads, and Canva design.',
+    note: 'Competitive remote freelance & boutique agency packages for international clients. Domain, hosting, and Meta ad spend are billed separately. Custom quotes available for multi-location clinics or bespoke apps.',
     plans: [
       {
         id: 'starter-business-website',
@@ -423,11 +465,11 @@ export const siteData: SiteConfig = {
         name: 'Starter Business Website',
         tagline: 'Clean, fast-loading company website built for mobile conversion and credibility.',
         billingLabel: 'One-time',
-        deliveryOrCadence: '7–10 days delivery',
+        deliveryOrCadence: '5–7 days delivery',
         prices: {
-          USD: '$950',
-          EUR: '€880',
-          AUD: 'A$1,450',
+          USD: '$250',
+          EUR: '€230',
+          AUD: 'A$380',
         },
         features: [
           '3–5 responsive pages',
@@ -446,11 +488,11 @@ export const siteData: SiteConfig = {
         name: 'Dental Clinic / Growth Website',
         tagline: 'Conversion-focused clinic or business platform designed to turn visitors into booked appointments.',
         billingLabel: 'One-time',
-        deliveryOrCadence: '2–3 weeks delivery',
+        deliveryOrCadence: '10–14 days delivery',
         prices: {
-          USD: '$2,200',
-          EUR: '€2,050',
-          AUD: 'A$3,400',
+          USD: '$450',
+          EUR: '€420',
+          AUD: 'A$690',
         },
         features: [
           '6–12 custom pages incl. dedicated treatment/service pages',
@@ -467,11 +509,11 @@ export const siteData: SiteConfig = {
         name: 'Custom E-Commerce & Web App',
         tagline: 'Bespoke online storefront or database-backed application tailored to your operations.',
         billingLabel: 'Starting at',
-        deliveryOrCadence: '3–5 weeks delivery',
+        deliveryOrCadence: '2–4 weeks delivery',
         prices: {
-          USD: '$3,800',
-          EUR: '€3,500',
-          AUD: 'A$5,850',
+          USD: '$850',
+          EUR: '€780',
+          AUD: 'A$1,300',
         },
         features: [
           'Full storefront or database-driven React + PHP/SQL/Supabase web app',
@@ -490,9 +532,9 @@ export const siteData: SiteConfig = {
         billingLabel: 'Per month',
         deliveryOrCadence: '48h creative turnaround',
         prices: {
-          USD: '$350',
-          EUR: '€320',
-          AUD: 'A$540',
+          USD: '$150',
+          EUR: '€140',
+          AUD: 'A$230',
         },
         features: [
           '12 custom social feed posts & 6 story graphics/month',
@@ -513,9 +555,9 @@ export const siteData: SiteConfig = {
         billingLabel: 'Per month',
         deliveryOrCadence: 'Monthly retainer',
         prices: {
-          USD: '$850',
-          EUR: '€780',
-          AUD: 'A$1,300',
+          USD: '$300',
+          EUR: '€280',
+          AUD: 'A$460',
         },
         features: [
           'Full Facebook & Instagram page management (16–20 posts/month)',
@@ -534,9 +576,9 @@ export const siteData: SiteConfig = {
         billingLabel: 'Per month',
         deliveryOrCadence: 'Dedicated partner',
         prices: {
-          USD: '$1,650',
-          EUR: '€1,520',
-          AUD: 'A$2,550',
+          USD: '$550',
+          EUR: '€510',
+          AUD: 'A$840',
         },
         features: [
           '25–30 custom posts, stories & carousel creatives/month',
